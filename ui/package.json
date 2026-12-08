@@ -17,7 +17,7 @@
     "oslc-client": "file:../../oslc-client",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
-    "rdflib": "^2.2.35"
+    "rdflib": "^2.4.2"
   },
   "devDependencies": {
     "@types/react": "^19.1.9",
